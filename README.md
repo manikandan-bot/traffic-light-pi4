@@ -142,7 +142,13 @@ while True:
 <img width="895" height="615" alt="Screenshot 2026-12-07 143528" src="https://github.com/user-attachments/assets/6f7d8df3-5416-4ada-bd2a-42540d3e597e" />
 
 ## Code Execution Output
-<img width="802" height="802" alt="image" src="https://github.com/user-attachments/assets/1ca1f19e-8bfe-4dc9-b243-8464786d53b4" />
+<img width="572" height="573" alt="image" src="https://github.com/user-attachments/assets/f8821a5c-b166-4fbb-8c0b-0a1cef6706e5" />
+
+
+
+<img width="587" height="662" alt="image" src="https://github.com/user-attachments/assets/603b6313-c7b9-4e6a-8142-d8b91c245ba6" />
+
+<img width="565" height="611" alt="image" src="https://github.com/user-attachments/assets/9b23a877-b7d5-4b23-b311-247d6b238ce6" />
 
 
 # Result
