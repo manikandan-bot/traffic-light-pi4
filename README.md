@@ -1,6 +1,6 @@
-# Experiment ___: Traffic Light Control System Using Raspberry Pi 4
-## Name:
-## Reg No:
+# Experiment 2: Traffic Light Control System Using Raspberry Pi 4
+## Name: MANIKANDAN T
+## Reg No: 212224110037
 # Aim
 
 To design and simulate a traffic light control system using Raspberry Pi 4 by interfacing Red, Yellow, and Green LEDs and implementing a programmed sequence to control traffic signal operations.
@@ -106,9 +106,44 @@ Step 5: Verify the output
 4. Confirm that only the intended traffic signal LED is ON at each stage.
 
 # Output
-* Python code
-* Circuit Connection
-* Code Execution Output
+## Python code
+```
+import RPi.GPIO as GPIO
+import time
+
+GPIO.setmode(GPIO.BCM)
+
+red = 17
+yellow = 27
+green = 22
+
+GPIO.setup(red, GPIO.OUT)
+GPIO.setup(yellow, GPIO.OUT)
+GPIO.setup(green, GPIO.OUT)
+
+while True:
+    GPIO.output(red, 1)
+    GPIO.output(yellow, 0)
+    GPIO.output(green, 0)
+    time.sleep(5)
+
+    GPIO.output(red, 0)
+    GPIO.output(yellow, 0)
+    GPIO.output(green, 1)
+    time.sleep(5)
+
+    GPIO.output(red, 0)
+    GPIO.output(yellow, 1)
+    GPIO.output(green, 0)
+    time.sleep(2)
+
+```
+## Circuit Connection
+<img width="895" height="615" alt="Screenshot 2026-12-07 143528" src="https://github.com/user-attachments/assets/6f7d8df3-5416-4ada-bd2a-42540d3e597e" />
+
+## Code Execution Output
+<img width="2164" height="727" alt="image" src="https://github.com/user-attachments/assets/6d723645-9515-4e30-bdf5-de3730e83f5f" />
+
 # Result
 
 The traffic light control system was successfully designed and simulated using Raspberry Pi 4. The Red, Yellow, and Green LEDs were interfaced with the GPIO pins and controlled through a Python program. The LEDs operated in the predefined sequence with appropriate time delays, demonstrating the working of a basic automated traffic signal system.
